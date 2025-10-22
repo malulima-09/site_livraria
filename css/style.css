@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f8f8f8;
+}
+
+header {
+    background-color: #929E77;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    filter: brightness(0) saturate(100%) invert(85%) sepia(12%) saturate(318%) hue-rotate(34deg) brightness(88%) contrast(87%);
+}
+
+.logo span {
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+header input {
+    width: 40%;
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+
+header .icons {
+    color: white;
+    font-size: 20px;
+}
+
+nav {
+    background-color: #929E77;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+    font-weight: bold;
+}
+
+nav a.ativo {
+    text-decoration: underline;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 30px;
+}
+
+.livro {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+.livro:hover {
+    transform: scale(1.03);
+}
+
+.livro img {
+    width: 150px;
+    height: 220px;
+    object-fit: cover;
+}
+
+.livro button {
+    background-color: #929E77;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    margin-top: 8px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.livro span {
+    display: block;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+.navegacao{
+    display: flex;
+    background-color: #929E77;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    width: 100px;
+}
+
+.navegacao input{
+    width: 600px;
+    height: 45px;
+    border-radius: 10px;
+}
